@@ -1,20 +1,20 @@
 {
-  "name": "torch_tb_profiler",
-  "package": "torch-tb-profiler",
-  "version": "1.0.0",
-  "title": "مكتبة torch_tb_profiler — مكتبة torch_tb_profiler للغة APL للغة APL",
-  "description": "مكتبة torch_tb_profiler للغة APL. كلمات عربية للغة APL تلف حزمة torch_tb_profiler.",
-  "entry": "torch_tb_profiler_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torch-tb-profiler"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torch_tb_profiler"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torch_tb_profiler"
+ "name": "torch_tb_profiler",
+ "package": "torch-tb-profiler",
+ "version": "1.0.0",
+ "title": "مكتبة torch_tb_profiler للغة APL",
+ "description": "مكتبة torch_tb_profiler للغة APL. كلمات عربية للغة APL تلف حزمة torch_tb_profiler.",
+ "entry": "torch_tb_profiler_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torch-tb-profiler"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torch_tb_profiler"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torch_tb_profiler"
 }
